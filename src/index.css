@@ -1,0 +1,24 @@
+@font-face {
+  font-family: "lale";
+  src: url("/src/assets/Lalezar.ttf") format("truetype");
+
+}
+
+@font-face {
+  font-family: "yekan";
+  src: url("/src/assets/Yekan.ttf") format("truetype");
+
+}
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
