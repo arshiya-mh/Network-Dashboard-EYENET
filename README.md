@@ -1,16 +1,53 @@
-# React + Vite
+# EYENET Dashboard 🌐📊
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive React web application for organizational network control and monitoring. Built with React, TailwindCSS, and Flowbite, it provides smooth data visualization and user-friendly interaction for monitoring **bandwidth**, **device status**, and **server temperatures**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📌 Features
+- ✅ Real-time bandwidth and performance analytics  
+- ✅ Device status and connectivity monitoring  
+- ✅ Server temperature tracking and visualization  
+- ✅ Interactive charts with Recharts  
+- ✅ Login and signup pages with React Hook Form & Yup  
+- ✅ Fully frontend application (no backend required)  
+- ✅ Responsive and modern UI built with TailwindCSS & Flowbite  
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
+- React  
+- Vite  
+- TailwindCSS   
+- Recharts  
+- React Router DOM  
+- Animate.css  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📥 Installation & Usage
+1. Clone the repository  
+2. Run `npm install` to install dependencies  
+3. Run the React app with `npm run dev`  
+4. Build for production with `npm run build`  
+5. Preview production build with `npm run preview`  
+6. Open your browser at `http://localhost:5173`  
+
+---
+
+## 🎨 Design & Demo
+🔗 [View Project Demo](https://network-dashboard-eyenet.vercel.app/login)
+
+---
+
+## 🖼️ Screenshot
+![NetScope Dashboard](./src/assets/readmebanner.jpg)
+
+---
+
+## 📜 License
+This project is open-source and free to use.
+
+---
+
+🚀 Developed by Arshiya MH
